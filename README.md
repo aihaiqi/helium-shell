@@ -1,5 +1,8 @@
 # Helium Shell（氦启终端）
 
+> **版权声明**：Copyright © 2026 aihaiqi. All Rights Reserved.
+> 本软件为闭源专有软件，仅授权在个人学习、教学、CTF 竞赛等非商业场景下安装使用，禁止分发、商用与反向工程。详见 [LICENSE](LICENSE) 与 [EULA.txt](EULA.txt)。
+
 **一款面向运维工程师的轻量级服务器管理工具**
 
 官网：https://aihaiqi.cn/helium-shell/
@@ -316,7 +319,13 @@ CPU、内存、Swap、磁盘、网络、负载，六条曲线。ECharts 画的�
 
 ## 许可协议
 
-[MIT License](LICENSE)
+本软件为**闭源专有软件**，著作权归 aihaiqi 所有，保留所有权利。
+
+- 仅允许在个人学习、教学、CTF 竞赛等非商业场景下安装并运行本软件，允许为备份保留一份完整安装包。
+- 未经书面许可，禁止复制、分发、出租、出售本软件，禁止用于商业经营、对外提供服务或集成进商业产品。
+- 禁止反向工程、反编译、反汇编，禁止修改或移除版权标识及授权校验机制。
+
+详细条款请参阅 [专有许可协议（LICENSE）](LICENSE)、[最终用户许可协议（EULA）](EULA.txt)；开源第三方组件声明请参阅 [NOTICE](NOTICE)。
 
 ---
 
